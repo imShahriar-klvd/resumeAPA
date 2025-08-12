@@ -1,0 +1,54 @@
+{
+  "personal": {
+    "firstName": "Shahriar",
+    "lastName": "Kolivand",
+    "title": "student of Computer Engineering",
+    "email": "imshahriar.klvd@gmail.com",
+    "phone": "0996 455 8505",
+    "github": "https://github.com/imshahriar-klvd"
+  },
+  "skills": [
+    {
+      "name": "C++",
+      "level": 3
+    },
+    {
+      "name": "Html&css",
+      "level": 1
+    },
+    {
+      "name": "Python",
+      "level": 3
+    },
+    {
+      "name": "git",
+      "level": 3
+    }
+  ],
+  "experience": [
+    {
+      "company": "example",
+      "role": "being Apprentice in a company",
+      "start": "2023",
+      "end": "Present",
+      "summary": "a bootcamp for machin learning"
+    }
+  ],
+  "education": [
+    {
+      "institution": "BuAli sina university",
+      "degree": "student of computer Engineering",
+      "start": "2024",
+      "end": "-"
+    }
+  ],
+  "projects": [
+    {
+      "name": "for example",
+      "role": "Backend",
+      "start": "2025",
+      "end": "2025",
+      "description": "doing backend with Django"
+    }
+  ]
+}

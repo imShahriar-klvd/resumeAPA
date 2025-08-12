@@ -1,0 +1,53 @@
+  <!doctype html>
+  <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Resume — Resume Builder</title>
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
+  <body>
+
+    <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+    <main id="app" class="container">
+      
+      <header id="header" class="card header-card">
+        <div class="avatar-wrap" id="avatar-wrap"></div>
+        <div class="hero">
+          <h1 id="name">Loading…</h1>
+          <p id="title" class="muted">Loading…</p>
+          <div id="contacts" class="contacts muted"></div>
+        </div>
+      </header>
+
+      <section id="about" class="card section"></section>
+
+      <div class="two-columns">
+        <div class="column small-col">
+          <section id="skills" class="card section"></section>
+          <section id="projects" class="card section"></section>
+        </div>
+        
+        <div class="column large-col">
+          <section id="education" class="card section"></section>
+          <section id="experience" class="card section"></section>
+        </div>
+      </div>
+
+      <div id="error" role="status" class="error" hidden></div>
+    </main>
+
+    <template id="skill-template">
+      <div class="skill">
+        <div class="skill-head">
+          <span class="skill-name"></span>
+          <span class="skill-level muted"></span>
+        </div>
+        <div class="skill-lines"></div>
+      </div>
+    </template>
+
+    <script src="script.js?v=2" defer></script>
+  </body>
+  </html>
